@@ -49,9 +49,6 @@ Based on **CRISP-DM**:
 
 ---
 
-## 7. Financial Impact
-Estimated **$171,477** gain through targeted retention strategies, factoring in retention costs, churn losses, and fees from retained customers.
-
 ---
 
 ## 8. Next Steps
